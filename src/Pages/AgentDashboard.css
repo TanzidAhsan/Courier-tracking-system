@@ -1,0 +1,118 @@
+.agent-dashboard {
+    max-width: 900px;
+    margin: 3rem auto 4rem;
+    padding: 0 1rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+.agent-title {
+    font-size: 2.2rem;
+    color: #FC6514;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    text-align: center;
+    user-select: none;
+}
+
+.agent-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 0.8rem;
+    font-size: 1rem;
+}
+
+.agent-table thead tr {
+    border-bottom: 2px solid #fc65144d;
+}
+
+.agent-table th,
+.agent-table td {
+    padding: 0.9rem 1.2rem;
+    text-align: left;
+    font-weight: 600;
+    color: #444;
+    vertical-align: middle;
+}
+
+.agent-table th {
+    color: #FC6514;
+    user-select: none;
+}
+
+.agent-table tbody tr {
+    background: #fff;
+    box-shadow: 0 3px 8px rgba(252, 101, 20, 0.15);
+    border-radius: 1rem;
+    transition: background-color 0.25s ease;
+}
+
+.agent-table tbody tr:hover {
+    background-color: #fff3e6;
+}
+
+.agent-table select {
+    padding: 0.4rem 0.7rem;
+    border-radius: 0.6rem;
+    border: 1.5px solid #ddd;
+    font-weight: 600;
+    cursor: pointer;
+    transition: border-color 0.3s ease;
+    width: 100%;
+    max-width: 160px;
+}
+
+.agent-table select:hover,
+.agent-table select:focus {
+    border-color: #FC6514;
+    outline: none;
+}
+
+/* Status pill styling */
+.status-pill {
+    display: inline-block;
+    padding: 0.25rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: white;
+    user-select: none;
+    text-transform: capitalize;
+}
+
+.status-picked_up {
+    background-color: #5bc0de;
+}
+
+.status-in_transit {
+    background-color: #f0ad4e;
+}
+
+.status-delivered {
+    background-color: #5cb85c;
+}
+
+.status-failed {
+    background-color: #d9534f;
+}
+
+/* No parcels message */
+.no-parcels {
+    text-align: center;
+    padding: 2rem;
+    font-style: italic;
+    color: #999;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .agent-table th,
+    .agent-table td {
+        padding: 0.6rem 0.8rem;
+        font-size: 0.9rem;
+    }
+
+    .agent-table select {
+        max-width: 100%;
+    }
+}

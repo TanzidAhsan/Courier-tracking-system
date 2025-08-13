@@ -1,0 +1,103 @@
+ /* Navbar container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #FC6514;
+  padding: 1rem 2rem;
+  color: white;
+  box-shadow: 0 4px 12px rgba(252, 101, 20, 0.4);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Left side: Logo */
+.navbar-left {
+  font-size: 1.5rem;
+  font-weight: 700;
+  user-select: none;
+}
+
+.navbar-logo {
+  color: white;
+  text-decoration: none;
+  letter-spacing: 0.06em;
+  transition: color 0.3s ease;
+}
+
+.navbar-logo:hover,
+.navbar-logo:focus {
+  color: #ffe2cf;
+  outline: none;
+}
+
+/* Center nav links container */
+.navbar-center {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex: 1;
+  flex-wrap: wrap;
+  margin: 0.5rem 0;
+}
+
+/* Nav links styling */
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  transition: background-color 0.25s ease, color 0.25s ease;
+  user-select: none;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #fff3e6;
+  outline: none;
+}
+
+/* Right side: Logout button */
+.navbar-right {
+  margin-left: auto;
+}
+
+.logout-btn {
+  background-color: white;
+  color: #FC6514;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(252, 101, 20, 0.3);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  user-select: none;
+}
+
+.logout-btn:hover,
+.logout-btn:focus {
+  background-color: #f8f1eb;
+  box-shadow: 0 6px 12px rgba(252, 101, 20, 0.6);
+  outline: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .navbar-center {
+    justify-content: flex-start;
+    gap: 1rem;
+    margin: 0.75rem 0 0 0;
+  }
+  
+  .navbar {
+    padding: 1rem;
+  }
+}

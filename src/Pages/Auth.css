@@ -1,0 +1,102 @@
+/* Container centers everything vertically and horizontally */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  background: linear-gradient(135deg, #fff7f1 0%, #ffecd8 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card with shadow and rounded corners */
+.auth-card {
+  background: #ffffff;
+  padding: 2.5rem 3rem;
+  border-radius: 1rem;
+  box-shadow: 0 8px 24px rgba(252, 101, 20, 0.15);
+  max-width: 420px;
+  width: 100%;
+  transition: transform 0.3s ease;
+}
+
+.auth-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Titles with branding color */
+.auth-title {
+  color: #FC6514;
+  font-weight: 700;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  user-select: none;
+}
+
+/* Form layout */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* Inputs and select styling */
+.auth-form input,
+.auth-form select {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  font-size: 1rem;
+  border: 1.5px solid #ddd;
+  border-radius: 0.6rem;
+  transition: border-color 0.3s ease;
+  outline-offset: 2px;
+}
+
+.auth-form input:focus,
+.auth-form select:focus {
+  border-color: #FC6514;
+  box-shadow: 0 0 8px rgba(252, 101, 20, 0.3);
+  outline: none;
+}
+
+/* Submit button */
+.auth-btn {
+  background-color: #FC6514;
+  color: white;
+  font-weight: 700;
+  padding: 1rem 0;
+  border: none;
+  border-radius: 0.7rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(252, 101, 20, 0.4);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  user-select: none;
+}
+
+.auth-btn:hover,
+.auth-btn:focus {
+  background-color: #e65a10;
+  box-shadow: 0 8px 16px rgba(230, 90, 16, 0.6);
+  outline: none;
+}
+
+/* Select dropdown specific */
+.auth-select {
+  cursor: pointer;
+}
+
+/* Responsive for smaller devices */
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 2rem 1.5rem;
+  }
+  .auth-title {
+    font-size: 1.6rem;
+  }
+  .auth-btn {
+    font-size: 1rem;
+    padding: 0.9rem 0;
+  }
+}
